@@ -1,31 +1,13 @@
-#include <bits/stdc++.h>
-#include <vector>
+#include<bits/stdc++.h>
 using namespace std;
 
-void merge(vector<int>& nums, int s, int e)
-{
-    if (s >= e)
-        return;
+void merer_short(vector<int>,int low, int heigh );
 
-    int med = s + (e - s) / 2;
+int main(){
+    vector<int> nums={3,1,2,4,1};
+    int low =0; 
+    int heigh= nums.size()-1;
 
-    merge(nums, s, med);
-    merge(nums, med + 1, e);
 
-    cout << "Left: ";
 
-    for (int i = s; i <= med; i++)
-        cout << nums[i] << " ";
-
-    cout << "| Right: ";
-
-    for (int i = med + 1; i <= e; i++)
-        cout << nums[i] << " ";
-
-    cout << endl;
-}
-int main()
-{
-    vector<int> nums = {5, 7, 2, 3, 9, 4, 5, 6, 1, 7};
-    merge(nums, 0, nums.size() - 1);
 }
