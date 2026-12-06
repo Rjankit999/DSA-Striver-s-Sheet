@@ -16,5 +16,6 @@ int main(){
     XOR1=(XOR1^n);
 
     cout<<(XOR1^XOR2);
+    
 
 }
