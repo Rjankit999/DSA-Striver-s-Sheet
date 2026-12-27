@@ -5,7 +5,7 @@ int main()
     vector<vector<int>> matrix = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
     int n = matrix.size(), m = matrix[0].size();
     vector<vector<int>> ans(n, vector<int>(m, 0));
-     for (int i = 0; i < n; i++)
+    for (int i = 0; i < n; i++)
     {
         for (int j = 0; j < m; j++)
         {
