@@ -3,7 +3,7 @@ using namespace std;
 
 int main()
 {
-    int n = 4, r = 2;
+    int n = 5, r = 0;
     int ans = 1;
     for (int i = 0; i < r; i++)
     {
